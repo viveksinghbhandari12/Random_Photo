@@ -1,0 +1,41 @@
+body{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: gold;
+    height: 100vh;
+
+}
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: black;
+  color: whitesmoke;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 20px;
+  background-color:yellowgreen;
+}
+
+.div{
+    display: grid;
+    color: black;
+    background-color: orange;
+    justify-content: center;
+    align-items: center;
+    border:  3px solid white;
+    border-radius: 5px;
+    height: 10vh;
+    width: 15vh;
+
+}
+
+
+
+

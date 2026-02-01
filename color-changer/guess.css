@@ -1,0 +1,47 @@
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 3px;
+    position:static;
+    gap: 30px;
+    background-color: black;
+    height: 30px;
+    left: 0;
+    color: orange;
+   
+}
+body{
+    color: orange;
+    background-color: black;
+   display: grid;
+   gap:20px;
+}
+.head{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+  
+}
+.head p{
+    display: flex;
+    justify-content: center; 
+}
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.details{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+#result{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    color: orange;
+}

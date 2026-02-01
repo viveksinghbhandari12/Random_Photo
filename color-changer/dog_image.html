@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMAGE FROM SERVER</title>
+
+<style>
+  body{
+    background:black;
+    color:white;
+    text-align:center;
+  }
+  #image img{
+    margin-top:20px;
+    width:300px;
+    border:3px solid red;
+    border-radius:8px;
+  }
+</style>
+</head>
+<body>
+
+<h1>HERE IS AN IMAGE FROM THE SERVER</h1>
+
+<form id="form">
+  <button type="submit">CLICK HERE TO GET IMAGE</button>
+</form>
+
+<div id="image"></div>
+
+<script>
+const form = document.querySelector("#form");
+const image = document.querySelector("#image");
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const api = "https://dog.ceo/api/breeds/image/random";
+  const xml = new XMLHttpRequest();
+
+  xml.open("GET", api);
+
+  xml.onreadystatechange = function(){
+    if (this.readyState === 4 && this.status === 200) {
+      const data = JSON.parse(this.responseText);
+      const imgUrl = data.message;
+
+      image.innerHTML = `<img src="${imgUrl}" alt="cat">`;
+    }
+  };
+
+  xml.send();
+});
+</script>
+
+</body>
+</html>

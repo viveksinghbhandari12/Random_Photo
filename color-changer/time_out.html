@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h1>HER A ABOUT ASYNCHRONOUS JAVASCRIPT
+    </h1>
+    <ol>
+        <li><h3>SetTimeout()</h3></li>
+        <li><h3>ClearTimeOut()</h3></li>
+        <li><h3>SetInterval()</h3></li>
+        <li><h3>ClearInterval()</h3></li>
+    </ol>
+
+    <div class="div">
+        <h2>Stop within 3 second or text will change</h2>
+        <button id="start">START</button>
+        <button id="stop">STOP</button>
+    </div>
+
+    <script>
+        const ele=document.querySelector("h2");
+        const start=document.querySelector("#start");
+        const _stop=document.querySelector("#stop");
+
+        const fn=function(){
+            ele.innerHTML="your click changed the text";
+        }
+        start.addEventListener("click",function(){
+            time=setTimeout(fn,4000);
+        });
+
+        _stop.addEventListener("click",function(){
+             clearTimeout(time);   
+        })
+
+
+    </script>
+    
+</body>
+</html>

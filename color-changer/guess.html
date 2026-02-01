@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS A NUMBER</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+<body>
+    <nav>
+        <a>HOME</a>
+        <a>CHAT GPT</a>
+    </nav>
+
+   <div class="head">
+    <p>GAME</p>
+    <p>TRY TO GUESS A NUMBER BETWEEN 1-100</p>
+    <p>YOU GOT 10 CHANCE'S TO GET IT RIGHT</p>
+   </div>
+
+   <form class="container">
+    <label for="guess-no">GUESS A NUMBER:: </label>
+    <input class="random" id="guess-no" class="guess-no">
+    <p><input type="submit" value="Submit Guess" class="submit-guess">
+    </p>
+   </form>
+   <div id="result"></div>
+
+
+   <div class="details">
+    <p><span class="pre-guesses">Previous Guesses</span></p>
+    <p>Remaining  ::<span class="guesses-remaining"> 10</span></p>
+   </div>
+   <script src="guess.js"></script>
+    
+</body>
+</html>

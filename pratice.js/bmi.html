@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+    <style>
+        body{
+            background-color:black;
+            color: aliceblue;
+            
+        }
+        *{
+            margin: 5px;
+            padding: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="nav">
+    <h1>CALCULATE YOUR BMI HERE</h1>
+    </nav>
+   <form id="form">
+    <div class="info">
+        <p><label >YOUR WEIGHT IN KGS</label><input type="number " id="weight"></p>
+        <p><label>HEIGHT IN CM</label><input type="number"  id="height"></p>
+    </div>
+    <button type="submit" id="result">CALCULTE</button>
+    <div id="display"></div>
+    </form>
+
+    <div>
+        <p>BMI > 18.9 :LOW</p>
+        <p>BMI BETWEEN 19-24.9 ::IDEAL</p>
+        <p>BMI BETWEEN 25-29.9 ::HIGH</p>
+        <p>BMI BETWEEN  30-39.9 :: OBESE</p>
+    </div>
+
+
+<script>
+    
+    const formt=document.querySelector("#form");
+    form.addEventListener("submit",function(e){
+        e.preventDefault();
+        const height=parseInt( document.querySelector("#height").value);
+    const weight= parseInt(document.querySelector("#weight").value);
+     const display=document.querySelector("#display");
+    
+
+        if(isNaN(height)||height===""||height<0){
+            display.innerHTML="PLEASE ENTER VALID VALUES";
+            return;
+        }else if(isNaN(weight)||weight===""||weight<0){
+            display.innerHTML="PLEASE ENTER VALID VALUES";
+        }
+        else{
+            display.innerHTML=(weight/(height*height/10000));
+        }
+
+
+        
+        
+        
+
+    })
+
+
+    
+</script>
+</body>
+</html>
